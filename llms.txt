@@ -1,0 +1,9 @@
+# /Dar ul Shifa Medical and dental center/
+
+Canonical Origin: https://haseeb-demo.github.io/dar-ul-shifa-medical-and-dental-center
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dar-ul-shifa-medical-and-dental-center/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dar-ul-shifa-medical-and-dental-center/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dar-ul-shifa-medical-and-dental-center/robots.txt): Crawler rules and permissions.
